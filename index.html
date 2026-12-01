@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Edit your username in the page title below -->
+  <title>Portfolio | Yokoso</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#hero" class="nav__logo">Zaki<span>.</span></a>
+
+      <button class="nav__toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="nav-menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <ul class="nav__list" id="nav-menu">
+        <li><a href="#hero" class="nav__link">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero__layout">
+        <div class="hero__content">
+          <p class="hero__kicker animate-fade-up">Hello, I am </p>
+
+          <!-- Edit your username below -->
+          <h1 class="hero__title animate-fade-up delay-1">Zaki Ahmad</h1>
+
+          <p class="hero__subtitle animate-fade-up delay-2">
+            Front-end web developer building fast, responsive interfaces in HTML, CSS, and JavaScript
+          </p>
+
+          <p class="hero__description animate-fade-up delay-3">
+            Focused on clear layout, accessible interactions, and lightweight code without heavy frameworks.
+          </p>
+
+          <div class="hero__actions animate-fade-up delay-4">
+            <a href="#projects" class="btn btn--primary">View projects</a>
+            <a href="#contact" class="btn btn--outline">Contact</a>
+          </div>
+        </div>
+
+        <aside class="hero__visual animate-fade-up delay-3" aria-label="Featured work index">
+          <div class="work-preview">
+            <div class="work-preview__header">
+              <span class="work-preview__title">Selected index</span>
+              <span class="work-preview__meta">03 items</span>
+            </div>
+
+            <ul class="work-preview__list">
+              <li>
+                <a href="#projects" class="work-preview__row is-featured">
+                  <span class="work-preview__num">01</span>
+                  <span class="work-preview__name">Responsive Portfolio</span>
+                  <span class="work-preview__tag">HTML / CSS / JS</span>
+                </a>
+              </li>
+              <li>
+                <a href="#projects" class="work-preview__row">
+                  <span class="work-preview__num">02</span>
+                  <span class="work-preview__name">Interactive Task Board</span>
+                  <span class="work-preview__tag">Vanilla JS</span>
+                </a>
+              </li>
+              <li>
+                <a href="#projects" class="work-preview__row">
+                  <span class="work-preview__num">03</span>
+                  <span class="work-preview__name">Weather Forecast App</span>
+                  <span class="work-preview__tag">REST API</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__kicker">01 / About</p>
+          <h2 class="section__title">About me</h2>
+        </div>
+
+        <div class="about__layout">
+          <div class="about__bio">
+            <p>
+              I'm Zaki Ahmad Chughtai, a beginner web developer learning how to turn ideas into
+              clean, responsive websites from scratch.
+            </p>
+            <p>
+              Right now I focus on writing semantic HTML, organizing stylesheets
+              without frameworks, and building clear, accessible interactions with
+              vanilla JavaScript.
+            </p>
+          </div>
+
+          <div class="about__skills" aria-labelledby="skills-heading">
+            <h3 id="skills-heading" class="about__skills-title">Current skills</h3>
+            <ul class="skills-list">
+              <li class="skill-card">
+                <span class="skill-card__num">01</span>
+                <div class="skill-card__info">
+                  <h4 class="skill-card__name">HTML</h4>
+                  <p class="skill-card__desc">Semantic structure, forms, and accessible landmarks</p>
+                </div>
+              </li>
+              <li class="skill-card">
+                <span class="skill-card__num">02</span>
+                <div class="skill-card__info">
+                  <h4 class="skill-card__name">CSS</h4>
+                  <p class="skill-card__desc">Flexbox, Grid, custom properties, and responsive layouts</p>
+                </div>
+              </li>
+              <li class="skill-card">
+                <span class="skill-card__num">03</span>
+                <div class="skill-card__info">
+                  <h4 class="skill-card__name">JavaScript</h4>
+                  <p class="skill-card__desc">DOM manipulation, events, and interactive UI logic</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__kicker">02 / Projects</p>
+          <h2 class="section__title">Projects</h2>
+        </div>
+
+        <div class="projects__grid">
+          <article class="project-card">
+            <div class="project-card__top">
+              <div class="project-card__meta">
+                <span class="project-card__num">01</span>
+                <span class="project-card__tag">HTML / CSS / JS</span>
+              </div>
+              <h3 class="project-card__title">Personal Portfolio</h3>
+              <p class="project-card__desc">
+                A responsive dark-themed portfolio built from scratch with semantic HTML,
+                custom CSS Grid layouts, and vanilla JavaScript navigation.
+              </p>
+              <p class="project-card__extra" id="project-extra-1" hidden>
+                Placeholder project: includes sticky scroll-aware navigation, mobile menu
+                toggle, and responsive sections. Add your live URL here later.
+              </p>
+            </div>
+            <button
+              type="button"
+              class="btn btn--outline project-card__btn"
+              aria-expanded="false"
+              aria-controls="project-extra-1"
+            >
+              View details
+            </button>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__top">
+              <div class="project-card__meta">
+                <span class="project-card__num">02</span>
+                <span class="project-card__tag">Vanilla JS</span>
+              </div>
+              <h3 class="project-card__title">Calculator App</h3>
+              <p class="project-card__desc">
+                A clean web calculator supporting basic arithmetic operations, keyboard
+                input, and clear error handling in vanilla JavaScript.
+              </p>
+              <p class="project-card__extra" id="project-extra-2" hidden>
+                Placeholder project: practices CSS Grid button alignment, click &amp;
+                keyboard event listeners, and state updates. Add your live URL here later.
+              </p>
+            </div>
+            <button
+              type="button"
+              class="btn btn--outline project-card__btn"
+              aria-expanded="false"
+              aria-controls="project-extra-2"
+            >
+              View details
+            </button>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__top">
+              <div class="project-card__meta">
+                <span class="project-card__num">03</span>
+                <span class="project-card__tag">HTML / CSS / JS</span>
+              </div>
+              <h3 class="project-card__title">Netflix-Inspired Movie Website</h3>
+              <p class="project-card__desc">
+                A dark streaming landing page featuring a hero banner, horizontal movie
+                rows, and interactive card hover previews.
+              </p>
+              <p class="project-card__extra" id="project-extra-3" hidden>
+                Placeholder project: practices responsive Flexbox rows, dark UI contrast,
+                and interactive trailer/modal previews. Add your live URL here later.
+              </p>
+            </div>
+            <button
+              type="button"
+              class="btn btn--outline project-card__btn"
+              aria-expanded="false"
+              aria-controls="project-extra-3"
+            >
+              View details
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__kicker">03 / Contact</p>
+          <h2 class="section__title">Contact</h2>
+        </div>
+
+        <div class="contact__layout">
+          <div class="contact__info">
+            <p class="contact__lead">
+              Have a project idea, question, or opportunity you'd like to discuss?
+              Send a message using the form and I'll get back to you.
+            </p>
+            <ul class="contact__meta">
+              <li>
+                <span class="contact__meta-label">Location</span>
+                <span class="contact__meta-value">Remote / Online</span>
+              </li>
+              <li>
+                <span class="contact__meta-label">Focus</span>
+                <span class="contact__meta-value">HTML, CSS &amp; Vanilla JS</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-field">
+              <label class="form-field__label" for="contact-name">Name</label>
+              <input
+                class="form-field__input"
+                type="text"
+                id="contact-name"
+                name="name"
+                placeholder="Your name"
+                autocomplete="name"
+                required
+              />
+              <p class="form-field__error" id="contact-name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-field__label" for="contact-email">Email</label>
+              <input
+                class="form-field__input"
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+              <p class="form-field__error" id="contact-email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-field__label" for="contact-message">Message</label>
+              <textarea
+                class="form-field__input form-field__textarea"
+                id="contact-message"
+                name="message"
+                rows="4"
+                placeholder="Write your message"
+                required
+              ></textarea>
+              <p class="form-field__error" id="contact-message-error" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn--primary contact-form__submit">
+              Send Message
+            </button>
+
+            <p class="contact-form__status" id="contact-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
